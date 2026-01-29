@@ -1,0 +1,51 @@
+[00:00:15.112] Server  LOG     ✓ Ready in 12.7s
+[00:00:52.110] Server  LOG     ○ Compiling / ...
+[00:01:15.137] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:15.207] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:18.316] Server  LOG     ○ Compiling /api/participants ...
+[00:01:20.676] Browser LOG     SlotList built with 3360 items
+[00:01:20.676] Browser LOG     Participants: 112
+[00:01:20.676] Browser LOG     SlotList built with 3360 items
+[00:01:20.676] Browser LOG     Participants: 112
+[00:05:07.262] Browser LOG     === SPIN CALCULATION START ===
+[00:05:07.263] Browser LOG     Winner selected: {"asal_sekolah":"SMAN 20 SBY","id":122,"name":"MOCH VANNDER ARDI RAMADHANI","nomor":"08133318192"}
+[00:05:07.263] Browser LOG     Safe zone range: 1680 - 2240
+[00:05:07.263] Browser LOG     Safe zone length: 560
+[00:05:07.263] Browser LOG     Winner index in safe zone: 72
+[00:05:07.263] Browser LOG     Winner absolute index in slotList: 1752
+[00:05:07.263] Browser LOG     Winner data at that index: {"asal_sekolah":"SMAN 20 SBY","id":122,"name":"MOCH VANNDER ARDI RAMADHANI","nomor":"08133318192"}
+[00:05:07.263] Browser LOG     Target scroll index: 1751
+[00:05:07.263] Browser LOG     This means visible items will be indices: 1751 , 1752 , 1753
+[00:05:07.263] Browser LOG     Winner at index 1752 should be at visible position 1
+[00:05:07.263] Browser LOG     Start scroll index (reset): 1120
+[00:05:07.263] Browser LOG     Distance to travel: 631
+[00:05:07.263] Browser LOG     === SPIN CALCULATION END ===
+[00:05:12.310] Browser LOG     === FINISH SPIN ===
+[00:05:12.310] Browser LOG     Final scroll index set to: 1751
+[00:05:12.310] Browser LOG     Winner slot index: 1752
+[00:05:12.310] Browser LOG     Visible items should be: 1751 , 1752 , 1753
+[00:05:12.310] Browser LOG     Winner should be at visible position 1 (center)
+[00:05:12.310] Browser LOG     Winner name: MOCH VANNDER ARDI RAMADHANI
+[00:05:15.312] Browser LOG     SlotList built with 3330 items
+[00:05:15.312] Browser LOG     Participants: 111
+[00:05:17.625] Browser LOG     === SPIN CALCULATION START ===
+[00:05:17.625] Browser LOG     Winner selected: {"asal_sekolah":"SMAN 10 SBY","id":162,"name":"Anggi","nomor":"0895809600909"}
+[00:05:17.625] Browser LOG     Safe zone range: 1665 - 2220
+[00:05:17.625] Browser LOG     Safe zone length: 555
+[00:05:17.625] Browser LOG     Winner index in safe zone: 106
+[00:05:17.625] Browser LOG     Winner absolute index in slotList: 1771
+[00:05:17.625] Browser LOG     Winner data at that index: {"asal_sekolah":"SMAN 10 SBY","id":162,"name":"Anggi","nomor":"0895809600909"}
+[00:05:17.625] Browser LOG     Target scroll index: 1770
+[00:05:17.625] Browser LOG     This means visible items will be indices: 1770 , 1771 , 1772
+[00:05:17.625] Browser LOG     Winner at index 1771 should be at visible position 1
+[00:05:17.625] Browser LOG     Start scroll index (reset): 1110
+[00:05:17.625] Browser LOG     Distance to travel: 660
+[00:05:17.625] Browser LOG     === SPIN CALCULATION END ===
+[00:05:22.607] Browser LOG     === FINISH SPIN ===
+[00:05:22.607] Browser LOG     Final scroll index set to: 1770
+[00:05:22.607] Browser LOG     Winner slot index: 1771
+[00:05:22.607] Browser LOG     Visible items should be: 1770 , 1771 , 1772
+[00:05:22.607] Browser LOG     Winner should be at visible position 1 (center)
+[00:05:22.607] Browser LOG     Winner name: Anggi
+[00:05:25.773] Browser LOG     SlotList built with 3300 items
+[00:05:25.773] Browser LOG     Participants: 110

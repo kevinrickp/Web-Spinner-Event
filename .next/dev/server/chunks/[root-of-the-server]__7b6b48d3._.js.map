@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 52, "column": 0}, "map": {"version":3,"sources":["file:///F:/Hypenamic/webspinner/webspinner/app/api/winner/route.js"],"sourcesContent":["import fs from \"fs\";\r\nimport path from \"path\";\r\n\r\nconst filePath = path.join(process.cwd(), \"data\", \"winner.json\");\r\n\r\nexport async function GET() {\r\n  const data = JSON.parse(fs.readFileSync(filePath, \"utf-8\"));\r\n  return Response.json(data);\r\n}\r\n\r\nexport async function POST(req) {\r\n  const body = await req.json();\r\n  fs.writeFileSync(filePath, JSON.stringify(body, null, 2));\r\n  return Response.json({ success: true });\r\n}\r\n"],"names":[],"mappings":";;;;;;AAAA;AACA;;;AAEA,MAAM,WAAW,4GAAI,CAAC,IAAI,CAAC,QAAQ,GAAG,IAAI,QAAQ;AAE3C,eAAe;IACpB,MAAM,OAAO,KAAK,KAAK,CAAC,wGAAE,CAAC,YAAY,CAAC,UAAU;IAClD,OAAO,SAAS,IAAI,CAAC;AACvB;AAEO,eAAe,KAAK,GAAG;IAC5B,MAAM,OAAO,MAAM,IAAI,IAAI;IAC3B,wGAAE,CAAC,aAAa,CAAC,UAAU,KAAK,SAAS,CAAC,MAAM,MAAM;IACtD,OAAO,SAAS,IAAI,CAAC;QAAE,SAAS;IAAK;AACvC"}}]
+}

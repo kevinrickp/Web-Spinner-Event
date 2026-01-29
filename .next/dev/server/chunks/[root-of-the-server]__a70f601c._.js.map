@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 40, "column": 0}, "map": {"version":3,"sources":["file:///F:/Hypenamic/webspinner/webspinner/app/api/participants/route.js"],"sourcesContent":["import { db } from \"@/app/lib/db\";\r\n\r\nexport async function GET() {\r\n  try {\r\n    const [rows] = await db.query(\r\n      \"SELECT id, name FROM participants WHERE is_winner = 0 ORDER BY id ASC\"\r\n    );\r\n\r\n    return Response.json(rows);\r\n  } catch (error) {\r\n    return new Response(\r\n      JSON.stringify({ error: \"Failed to fetch participants\" }),\r\n      { status: 500 }\r\n    );\r\n  }\r\n}\r\n"],"names":[],"mappings":";;;;;;;;;;AAEO,eAAe;IACpB,IAAI;QACF,MAAM,CAAC,KAAK,GAAG,MAAM,GAAG,KAAK,CAC3B;QAGF,OAAO,SAAS,IAAI,CAAC;IACvB,EAAE,OAAO,OAAO;QACd,OAAO,IAAI,SACT,KAAK,SAAS,CAAC;YAAE,OAAO;QAA+B,IACvD;YAAE,QAAQ;QAAI;IAElB;AACF"}}]
+}
